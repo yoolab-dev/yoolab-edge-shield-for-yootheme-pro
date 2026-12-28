@@ -1,0 +1,9 @@
+# Updates wait 7 days after a release (supply-chain cooldown).
+version: 2
+updates:
+  - package-ecosystem: opentofu
+    directory: /tofu
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
