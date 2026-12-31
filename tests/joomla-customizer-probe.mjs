@@ -14,7 +14,7 @@
 //                        Module"; must be published in a position). WRITES to that module.
 //   RULES=private,image  which rules to emulate (default both)
 //   ENFORCE=1  HEADLESS=1  JPASS=<admin password>
-// Usage: PW_MODULES=~/.claude/node_modules node tests/joomla-customizer-probe.mjs [baseUrl] [styleId]
+// Usage: PW_MODULES=/path/to/node_modules node tests/joomla-customizer-probe.mjs [baseUrl] [styleId]
 import { createRequire } from 'node:module';
 const { chromium } = createRequire(`${process.env.PW_MODULES ?? '.'}/`)('playwright');
 
