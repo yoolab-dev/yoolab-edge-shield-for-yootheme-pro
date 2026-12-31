@@ -84,11 +84,11 @@ echo '{ for k, v in local.selected : k => [for r in v : r.ref] }' \
 Customizer probe (needs the local Joomla sandbox on :8090 and Chrome):
 
 ```bash
-ENFORCE=1 RULES=private PW_MODULES=~/.claude/node_modules node tests/joomla-customizer-probe.mjs
+ENFORCE=1 RULES=private PW_MODULES=/path/to/node_modules node tests/joomla-customizer-probe.mjs
 # builder flow: WRITES to the article in ARTICLE (default 16); use a test article
-SCENARIO=builder ARTICLE=16 ENFORCE=1 RULES=private PW_MODULES=~/.claude/node_modules node tests/joomla-customizer-probe.mjs
+SCENARIO=builder ARTICLE=16 ENFORCE=1 RULES=private PW_MODULES=/path/to/node_modules node tests/joomla-customizer-probe.mjs
 # module builder flow: WRITES to the builder module titled MODULE (published in a position)
-SCENARIO=module MODULE="Edge Shield Probe Module" ENFORCE=1 RULES=private PW_MODULES=~/.claude/node_modules node tests/joomla-customizer-probe.mjs
+SCENARIO=module MODULE="Edge Shield Probe Module" ENFORCE=1 RULES=private PW_MODULES=/path/to/node_modules node tests/joomla-customizer-probe.mjs
 ```
 
 Live check against a zone, one CMS at a time (the zone holds one ruleset per phase):
