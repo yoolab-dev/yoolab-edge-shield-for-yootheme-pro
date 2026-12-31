@@ -4,6 +4,8 @@ Cloudflare WAF custom rules and rate limiting rules for YOOtheme Pro sites (Word
 Joomla). Not a CMS plugin: a ruleset file plus this guide. Route map and plan limits:
 research note in the parent workspace (`docs/research/2026-12-11-edge-shield.md`).
 
+**Website:** [yoolab.dev/plugins/edge-shield](https://yoolab.dev/plugins/edge-shield/) · **Guide:** [yoolab.dev/docs/edge-shield](https://yoolab.dev/docs/edge-shield/)
+
 Status: **tested on a live Cloudflare zone (Free plan) on 2026-12-11.** WordPress 18/18 and
 Joomla 13/13 cases of `tests/live-check.sh` passed; the Free search rate limit let 42 of 80
 burst requests through and answered 429 to the rest. Pro/Business rate limits were only
